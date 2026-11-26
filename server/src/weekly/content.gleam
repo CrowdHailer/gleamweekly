@@ -45,6 +45,46 @@ pub fn tag_from_string(tag) {
 
 pub const issues = [
   #(
+    "2026-11-26",
+    Some(
+      "First talk from Code BEAM Europe and the speakers for Gleam Gathering announced.",
+    ),
+    [
+      News(
+        "Gleam Language Update from Code BEAM Europe 2026",
+        "https://www.youtube.com/watch?v=Jm2HZhwreNs",
+        "An update from the Louis team on everything that has happened in the language this year, the most notable features introduced in 2026 and where Gleam is heading in 2027.",
+      ),
+      News(
+        "You should try Gleam",
+        "https://nchagnet.eu/blog/you-should-try-gleam/",
+        "Just in case you weren't yet fully convinced.",
+      ),
+      News(
+        "Gleam doesn't compile to Erlang source anymore",
+        "https://gleam.run/news/gleam-doesnt-compile-to-erlang-source-anymore/",
+        "Gleam v1.19.0 released",
+      ),
+      News(
+        "Almost the entire lineup for Gleam Gathering 2027 is announced.",
+        "https://gleamgathering.com/#speakers",
+        "These lovely people make an excellent lineup and we have one more coming soon.",
+      ),
+    ],
+    [
+      Also(
+        "Gleam case exhaustiveness, as a fan",
+        "https://oyster.pckt.blog/gleam-case-exhaustiveness-as-a-fan-fd4whyp",
+        BlogPost,
+      ),
+      Also(
+        "BEAM room at Fosdem 2027 confirmed. The call for talks is open",
+        "https://beam-fosdem.dev/call-for-talks/",
+        Meetup,
+      ),
+    ],
+  ),
+  #(
     "2026-10-29",
     Some("Gleam gets a new web framework."),
     [
